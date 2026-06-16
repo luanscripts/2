@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Omnie7/Luxy5X/refs/heads/main/main.luau"))()
